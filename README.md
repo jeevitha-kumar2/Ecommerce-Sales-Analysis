@@ -36,3 +36,26 @@ Completed – Data analysis and visualisations.
 
 ## Conclusion
 This project demonstrates how Python and data analysis techniques can transform raw sales data into meaningful business insights and support data-driven decision-making.
+## Power BI Dashboard
+
+Created an interactive Power BI dashboard to analyse e-commerce sales, customer behaviour, and product profitability.
+
+### Dashboard Pages
+1. Sales Performance Overview
+2. Geographical Analysis
+3. Product & Customer Performance
+
+### Key Features
+- Total Customers, Products, Sales and Profit KPIs
+- Top 10 products by sales and profit
+- Bottom 10 loss-making products
+- Customer segment performance
+- Top 10 customers by sales and profit
+- Interactive Category and Segment slicers
+
+### Key Metrics
+- Total Customers: 804
+- Total Sales: $2.33M
+- Total Profit: $292.30K
+
+**Tools:** Microsoft Power BI, Power Query
